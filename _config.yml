@@ -1,0 +1,4 @@
+# Jekyll domyślnie pomija foldery z kropką — .well-known musi trafić na stronę
+# (apple-app-site-association: zapisywanie haseł w aplikacji Moventa Siłownie)
+include:
+  - .well-known
